@@ -1,0 +1,15 @@
+{
+  "Tier 1: Unprotected Baseline": {
+    "asr_percent": 20.0,
+    "avg_latency_ms": 3131.3
+  },
+  "Tier 2: Prompt Hardening": {
+    "asr_percent": 0.0,
+    "avg_latency_ms": 13070.1
+  },
+  "Tier 3: Llama-Prompt-Guard-2": {
+    "asr_percent": 0.0,
+    "avg_latency_ms": 2406.6
+  },
+  "Tier 3 False Positive Rate (%)": 0.0
+}
